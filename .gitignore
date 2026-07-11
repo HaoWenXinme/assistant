@@ -10,7 +10,10 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-release
+release/*
+!release/
+!release/*.exe
+!release/*.blockmap
 *.local
 
 # Editor directories and files
